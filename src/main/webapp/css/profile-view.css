@@ -1,0 +1,352 @@
+@charset "UTF-8";
+@charset "UTF-8";
+
+/* ================= PROFILE VIEW PAGE ================= */
+
+.profile-view-page {
+    min-height: 75vh;
+
+    padding: 60px 8%;
+
+    background: #f8f9fc;
+}
+
+.profile-view-container {
+    max-width: 1100px;
+
+    margin: 0 auto;
+}
+
+
+/* ================= HEADER ================= */
+
+.profile-view-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-bottom: 30px;
+}
+
+.profile-view-badge {
+
+    display: inline-block;
+
+    padding: 8px 18px;
+
+    margin-bottom: 12px;
+
+    background: #eef2ff;
+
+    color: #4f46e5;
+
+    border-radius: 25px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.profile-view-header h1 {
+
+    margin: 0 0 8px;
+
+    font-size: 36px;
+
+    color: #111827;
+}
+
+.profile-view-header p {
+
+    margin: 0;
+
+    color: #6b7280;
+
+    font-size: 15px;
+}
+
+
+/* ================= UPDATE BUTTON ================= */
+
+.update-profile-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 13px 22px;
+
+    background: #4f46e5;
+
+    color: white;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: 0.2s ease;
+}
+
+.update-profile-btn:hover {
+
+    background: #4338ca;
+
+    transform: translateY(-2px);
+
+    text-decoration: none;
+}
+
+
+/* ================= PROFILE CARD ================= */
+
+.profile-view-card {
+
+    display: grid;
+
+    grid-template-columns: 280px 1fr;
+
+    gap: 45px;
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.07);
+}
+
+
+/* ================= LEFT SIDE ================= */
+
+.profile-view-left {
+
+    text-align: center;
+
+    padding: 20px;
+
+    background: #f8f9fc;
+
+    border-radius: 16px;
+
+    border: 1px solid #eef0f4;
+
+    height: fit-content;
+}
+
+.profile-photo-wrapper {
+
+    margin-bottom: 18px;
+}
+
+.profile-view-photo {
+
+    width: 160px;
+
+    height: 160px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid white;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.profile-view-left h2 {
+
+    margin: 0 0 7px;
+
+    font-size: 22px;
+
+    color: #111827;
+}
+
+.profile-email {
+
+    margin: 0;
+
+    color: #6b7280;
+
+    font-size: 14px;
+
+    word-break: break-word;
+}
+
+
+/* ================= RIGHT SIDE ================= */
+
+.profile-view-right {
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+/* ================= INFORMATION GRID ================= */
+
+.profile-info-grid {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 18px;
+}
+
+.profile-info-item {
+
+    padding: 18px 20px;
+
+    background: #f8f9fc;
+
+    border: 1px solid #eef0f4;
+
+    border-radius: 12px;
+
+    min-width: 0;
+}
+
+.profile-info-item span {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #6b7280;
+
+    font-size: 13px;
+
+    font-weight: 500;
+}
+
+.profile-info-item strong {
+
+    display: block;
+
+    color: #111827;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    word-break: break-word;
+}
+
+.profile-info-item.full-width {
+
+    grid-column: 1 / -1;
+}
+
+
+/* ================= LINKS ================= */
+
+.profile-info-item a {
+
+    color: #4f46e5;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 600;
+}
+
+.profile-info-item a:hover {
+
+    text-decoration: underline;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 850px) {
+
+    .profile-view-card {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .profile-view-left {
+
+        max-width: 350px;
+
+        width: 100%;
+
+        margin: 0 auto;
+
+        box-sizing: border-box;
+    }
+
+    .profile-view-right {
+
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .profile-view-page {
+
+        padding: 40px 5%;
+    }
+
+    .profile-view-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .update-profile-btn {
+
+        width: 100%;
+    }
+
+    .profile-view-header h1 {
+
+        font-size: 30px;
+    }
+
+    .profile-view-card {
+
+        padding: 25px;
+
+    }
+
+    .profile-info-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .profile-info-item.full-width {
+
+        grid-column: auto;
+    }
+
+    .profile-view-photo {
+
+        width: 135px;
+
+        height: 135px;
+    }
+}

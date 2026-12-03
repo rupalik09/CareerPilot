@@ -1,0 +1,767 @@
+@charset "UTF-8";
+/* =========================================================
+   CAREERPILOT - PLACEMENT TRACKER
+   ========================================================= */
+/* =====================================================
+   HEADER
+   ===================================================== */
+
+.site-header {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.header-inner {
+    width: 100%;
+    max-width: none;
+    margin: 0px;
+    padding: 10px 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+/* =====================================================
+   BRAND
+   ===================================================== */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    text-decoration: none;
+    color: #2563eb;
+}
+
+.brand-logo {
+    width: 62px;
+    height: 62px;
+
+    background: linear-gradient(
+        135deg,
+        #4f46e5,
+        #7c3aed
+    );
+
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.brand-name {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+
+/* =====================================================
+   NAVIGATION
+   ===================================================== */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: 500;
+
+    color: #111827;
+
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+.nav-links a.active {
+    color: #2563eb;
+}
+
+
+/* =========================================================
+   PAGE
+   ========================================================= */
+
+.placement-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.placement-heading {
+    margin-bottom: 35px;
+}
+
+.page-badge {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: #eef2ff;
+    color: #4f46e5;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.placement-heading h1 {
+    margin: 0 0 12px;
+    font-size: 38px;
+    font-weight: 800;
+    color: #111827;
+}
+
+.placement-heading p {
+    margin: 0;
+    max-width: 700px;
+    color: #6b7280;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+   ========================================================= */
+
+.error-message {
+    margin-bottom: 25px;
+    padding: 14px 18px;
+    border-radius: 10px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+   ========================================================= */
+
+.placement-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.05);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.summary-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    margin-bottom: 15px;
+    background: #eef2ff;
+}
+
+.summary-card h3 {
+    margin: 0 0 6px;
+    font-size: 28px;
+    font-weight: 800;
+    color: #111827;
+}
+
+.summary-card p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   FILTER CARD
+   ========================================================= */
+
+.placement-filter-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.05);
+}
+
+.filter-heading {
+    margin-bottom: 20px;
+}
+
+.filter-heading h2 {
+    margin: 0 0 6px;
+    font-size: 20px;
+    color: #111827;
+}
+
+.filter-heading p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   FILTER FORM
+   ========================================================= */
+
+.placement-filter-form {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto auto;
+    gap: 14px;
+    align-items: end;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.filter-group label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #374151;
+}
+
+.filter-group input,
+.filter-group select {
+    width: 100%;
+    height: 44px;
+    padding: 0 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #111827;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+
+/* =========================================================
+   FILTER BUTTONS
+   ========================================================= */
+
+.filter-btn {
+    height: 44px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 9px;
+    background: #4f46e5;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease,
+                transform 0.2s ease;
+}
+
+.filter-btn:hover {
+    background: #4338ca;
+    transform: translateY(-1px);
+}
+
+.clear-filter-btn {
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 18px;
+    border-radius: 9px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    color: #374151;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    box-sizing: border-box;
+    transition: background 0.2s ease;
+}
+
+.clear-filter-btn:hover {
+    background: #f9fafb;
+}
+
+
+/* =========================================================
+   RESULTS CARD
+   ========================================================= */
+
+.placement-results-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.05);
+}
+
+.results-heading {
+    padding: 25px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.results-heading h2 {
+    margin: 0 0 6px;
+    font-size: 21px;
+    color: #111827;
+}
+
+.results-heading p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   ========================================================= */
+
+.placement-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.placement-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1050px;
+}
+
+.placement-table thead {
+    background: #f9fafb;
+}
+
+.placement-table th {
+    padding: 15px 18px;
+    text-align: left;
+    color: #4b5563;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid #e5e7eb;
+    white-space: nowrap;
+}
+
+.placement-table td {
+    padding: 18px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: top;
+    color: #374151;
+    font-size: 14px;
+}
+
+.placement-table tbody tr {
+    transition: background 0.15s ease;
+}
+
+.placement-table tbody tr:hover {
+    background: #fafbff;
+}
+
+.placement-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   COMPANY
+   ========================================================= */
+
+.company-name {
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 5px;
+}
+
+.job-role {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   APPLICATION DATE
+   ========================================================= */
+
+.application-date {
+    white-space: nowrap;
+    color: #4b5563;
+}
+
+
+/* =========================================================
+   STATUS BADGES
+   ========================================================= */
+
+.placement-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+
+/* Application statuses */
+
+.status-applied {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.status-under-review {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.status-interview {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.status-selected {
+    background: #ecfdf5;
+    color: #047857;
+}
+
+.status-rejected {
+    background: #fef2f2;
+    color: #b91c1c;
+}
+
+.status-withdrawn {
+    background: #f3f4f6;
+    color: #4b5563;
+}
+
+
+/* =========================================================
+   INTERVIEW DETAILS
+   ========================================================= */
+
+.interview-details {
+    min-width: 190px;
+}
+
+.interview-date {
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 5px;
+}
+
+.interview-time {
+    color: #6b7280;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.interview-mode {
+    color: #4b5563;
+    font-size: 13px;
+}
+
+.interview-location {
+    color: #6b7280;
+    font-size: 12px;
+    margin-top: 4px;
+    word-break: break-word;
+}
+
+
+/* No interview */
+
+.no-interview {
+    color: #9ca3af;
+    font-size: 13px;
+    font-style: italic;
+}
+
+
+/* =========================================================
+   OVERALL STAGE
+   ========================================================= */
+
+.overall-stage {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.stage-selected {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.stage-rejected {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.stage-withdrawn {
+    background: #f3f4f6;
+    color: #4b5563;
+}
+
+.stage-interview {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.stage-review {
+    background: #ffedd5;
+    color: #9a3412;
+}
+
+.stage-applied {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+
+/* =========================================================
+   JOB LINK
+   ========================================================= */
+
+.placement-job-link {
+    display: inline-block;
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.placement-job-link:hover {
+    text-decoration: underline;
+}
+
+.no-data {
+    color: #9ca3af;
+}
+
+
+/* =========================================================
+   NOTES
+   ========================================================= */
+
+.placement-notes {
+    max-width: 220px;
+    color: #6b7280;
+    font-size: 13px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.placement-empty {
+    padding: 70px 25px;
+    text-align: center;
+}
+
+.placement-empty-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    background: #eef2ff;
+    font-size: 28px;
+}
+
+.placement-empty h3 {
+    margin: 0 0 8px;
+    color: #111827;
+    font-size: 20px;
+}
+
+.placement-empty p {
+    margin: 0 auto;
+    max-width: 480px;
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.site-footer {
+    margin-top: 50px;
+    background: #111827;
+    color: #ffffff;
+}
+
+.site-footer .footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 24px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-brand .brand-logo {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: #4f46e5;
+    color: #ffffff;
+    font-weight: 800;
+}
+
+.footer-brand strong {
+    font-size: 16px;
+}
+
+.footer-brand p {
+    margin: 4px 0 0;
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+.footer-bottom {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #374151;
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .placement-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .placement-filter-form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .filter-group:first-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    .placement-page {
+        padding: 40px 16px 60px;
+    }
+
+    .placement-heading h1 {
+        font-size: 30px;
+    }
+
+    .placement-heading p {
+        font-size: 14px;
+    }
+
+    .placement-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .placement-filter-card {
+        padding: 18px;
+    }
+
+    .placement-filter-form {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-group:first-child {
+        grid-column: auto;
+    }
+
+    .filter-btn,
+    .clear-filter-btn {
+        width: 100%;
+    }
+
+    .results-heading {
+        padding: 20px;
+    }
+
+}

@@ -1,0 +1,842 @@
+/* =========================================================
+   CAREERPILOT - APPLICATIONS PAGE
+   Complete CSS
+   ========================================================= */
+
+
+/* =========================================================
+   APPLICATIONS NAVBAR
+   Same style as Dashboard navbar
+   ========================================================= */
+
+.site-header {
+    width: 100%;
+    height: 90px;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #edf0f5;
+
+    box-sizing: border-box;
+}
+
+.site-header .header-inner {
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0 10.5%;
+
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* =========================================================
+   NAVBAR BRAND
+   ========================================================= */
+
+.site-header .brand {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    text-decoration: none;
+
+    color: #2864df;
+
+    flex-shrink: 0;
+}
+
+.site-header .brand-logo {
+    width: 56px;
+    height: 56px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background: linear-gradient(
+        135deg,
+        #4268ed,
+        #7139ed
+    );
+
+    color: #ffffff;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.site-header .brand-name {
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 29px;
+    font-weight: 750;
+
+    color: #2864df;
+}
+
+
+/* =========================================================
+   NAVBAR LINKS
+   ========================================================= */
+
+.site-header .nav-links {
+    display: flex;
+    align-items: center;
+
+    gap: 38px;
+
+    margin-left: auto;
+}
+
+.site-header .nav-links a {
+    position: relative;
+
+    padding: 10px 0;
+
+    text-decoration: none;
+
+    color: #384052;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: color 0.3s ease;
+}
+
+.site-header .nav-links a:hover {
+    color: #2864df;
+}
+
+.site-header .nav-links a.active {
+    color: #2864df;
+}
+
+
+/* Active Applications underline */
+
+.site-header .nav-links a.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+
+    bottom: 2px;
+
+    height: 2px;
+
+    background: #2864df;
+
+    border-radius: 2px;
+}
+
+
+/* =========================================================
+   APPLICATIONS PAGE
+   ========================================================= */
+
+.applications-page {
+    width: 100%;
+    max-width: 1280px;
+
+    margin: 0 auto;
+
+    padding: 70px 32px 80px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.applications-heading {
+    margin-bottom: 42px;
+}
+
+.page-badge {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 10px 18px;
+
+    margin-bottom: 22px;
+
+    background: #eef3ff;
+
+    color: #4168d9;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+}
+
+.applications-heading h1 {
+    margin: 0 0 14px;
+
+    color: #172033;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 48px;
+
+    line-height: 1.15;
+
+    font-weight: 700;
+
+    letter-spacing: -1px;
+}
+
+.applications-heading p {
+    margin: 0;
+
+    color: #667085;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+   ========================================================= */
+
+.error-message {
+    margin-bottom: 25px;
+
+    padding: 14px 18px;
+
+    background: #fef2f2;
+
+    border: 1px solid #fecaca;
+
+    border-radius: 10px;
+
+    color: #b91c1c;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   APPLICATION CARDS
+   ========================================================= */
+
+.application-form-card,
+.applications-list-card {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    margin-bottom: 36px;
+
+    padding: 40px;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 35px rgba(15, 23, 42, 0.08);
+}
+
+
+/* =========================================================
+   SECTION HEADING
+   ========================================================= */
+
+.section-heading {
+    margin-bottom: 32px;
+}
+
+.section-heading h2 {
+    margin: 0 0 8px;
+
+    color: #172033;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 30px;
+
+    line-height: 1.2;
+
+    font-weight: 700;
+}
+
+.section-heading p {
+    margin: 0;
+
+    color: #667085;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 28px;
+
+    margin-bottom: 26px;
+}
+
+.form-group {
+    margin-bottom: 26px;
+}
+
+.form-grid .form-group {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   LABELS
+   ========================================================= */
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    color: #172033;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   INPUT / SELECT / TEXTAREA
+   ========================================================= */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    color: #172033;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* Input + Select */
+
+.form-group input,
+.form-group select {
+    height: 56px;
+
+    padding: 0 16px;
+}
+
+
+/* Textarea */
+
+.form-group textarea {
+    min-height: 130px;
+
+    padding: 14px 16px;
+
+    resize: vertical;
+
+    line-height: 1.5;
+}
+
+
+/* Placeholder */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #94a3b8;
+}
+
+
+/* Focus */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #4f46e5;
+
+    box-shadow:
+        0 0 0 3px rgba(79, 70, 229, 0.10);
+}
+
+
+/* =========================================================
+   FORM BUTTONS
+   ========================================================= */
+
+.form-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-top: 10px;
+}
+
+
+/* Add / Update */
+
+.save-btn {
+    border: none;
+
+    padding: 14px 26px;
+
+    border-radius: 10px;
+
+    background: #2864df;
+
+    color: #ffffff;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 20px rgba(40, 100, 223, 0.18);
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.save-btn:hover {
+    background: #1f55c4;
+
+    transform: translateY(-1px);
+}
+
+
+/* Cancel */
+
+.cancel-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 13px 22px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    color: #475569;
+
+    text-decoration: none;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition: background 0.2s ease;
+}
+
+.cancel-btn:hover {
+    background: #f8fafc;
+}
+
+
+/* =========================================================
+   APPLICATION TABLE
+   ========================================================= */
+
+.table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+.applications-table {
+    width: 100%;
+
+    min-width: 950px;
+
+    border-collapse: collapse;
+}
+
+.applications-table thead {
+    background: #f8fafc;
+}
+
+.applications-table th {
+    padding: 17px 16px;
+
+    text-align: left;
+
+    color: #334155;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.applications-table td {
+    padding: 20px 16px;
+
+    color: #64748b;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 15px;
+
+    border-bottom: 1px solid #eef2f7;
+
+    vertical-align: middle;
+}
+
+.applications-table td strong {
+    color: #172033;
+}
+
+.applications-table tbody tr:hover {
+    background: #fafbff;
+}
+
+
+/* =========================================================
+   STATUS BADGE
+   ========================================================= */
+
+.status-badge {
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 7px 13px;
+
+    border-radius: 999px;
+
+    background: #eef2ff;
+
+    color: #4f46e5;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   JOB LINK
+   ========================================================= */
+
+.job-link {
+    color: #2864df;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+.job-link:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   NOTES
+   ========================================================= */
+
+.notes-text {
+    display: block;
+
+    max-width: 240px;
+
+    line-height: 1.5;
+}
+
+.no-data {
+    color: #94a3b8;
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+   ========================================================= */
+
+.action-buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+.edit-btn,
+.delete-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 8px 13px;
+
+    border-radius: 8px;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+/* Edit */
+
+.edit-btn {
+    background: #eef2ff;
+
+    color: #4f46e5;
+
+    text-decoration: none;
+}
+
+.edit-btn:hover {
+    background: #e0e7ff;
+}
+
+
+/* Delete */
+
+.delete-btn {
+    border: 1px solid #fecaca;
+
+    background: #ffffff;
+
+    color: #dc2626;
+}
+
+.delete-btn:hover {
+    background: #fef2f2;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.empty-state {
+    padding: 60px 20px;
+
+    text-align: center;
+}
+
+.empty-icon {
+    margin-bottom: 15px;
+
+    font-size: 42px;
+}
+
+.empty-state h3 {
+    margin: 0 0 8px;
+
+    color: #172033;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 22px;
+}
+
+.empty-state p {
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.applications-page + footer {
+    margin-top: 20px;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .site-header .header-inner {
+        padding: 0 5%;
+    }
+
+    .site-header .nav-links {
+        gap: 20px;
+    }
+
+    .applications-page {
+        padding: 60px 24px 70px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .site-header {
+        height: auto;
+    }
+
+    .site-header .header-inner {
+        padding: 20px;
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    .site-header .nav-links {
+        gap: 18px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .site-header .nav-links a {
+        font-size: 15px;
+    }
+
+    .site-header .brand-name {
+        font-size: 27px;
+    }
+
+    .site-header .brand-logo {
+        width: 54px;
+        height: 54px;
+    }
+
+    .applications-page {
+        padding: 40px 15px 50px;
+    }
+
+    .applications-heading {
+        margin-bottom: 32px;
+    }
+
+    .applications-heading h1 {
+        font-size: 36px;
+
+        letter-spacing: -0.5px;
+    }
+
+    .applications-heading p {
+        font-size: 16px;
+    }
+
+    .application-form-card,
+    .applications-list-card {
+        padding: 24px;
+
+        border-radius: 16px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+    }
+
+    .save-btn,
+    .cancel-btn {
+        width: 100%;
+
+        box-sizing: border-box;
+
+        text-align: center;
+    }
+}

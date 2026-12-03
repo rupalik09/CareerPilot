@@ -1,0 +1,13 @@
+
+# Generated build files
+/build/
+
+# Eclipse temporary files
+.metadata/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary logs
+*.log
